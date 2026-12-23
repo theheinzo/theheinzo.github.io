@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Heinzo</title>
-<meta name="claude:search" content="Portfolio website of Heinzo, the working name of Hein Kyaw Aung, a videographer and video editor in Dubai. Visitors scrub through stills from thirteen videos, play a travel film on the page, open each short film, boxing reel and food reel, then find experience, equipment, CV and contact details. Bright yellow poster look with large condensed lettering and a separate colour for every film.">
+<meta name="claude:search" content="Portfolio website of Heinzo, the working name of Hein Kyaw Aung, a videographer and video editor in Dubai. A silent 20-second showreel opens the page beside a list of twelve videos: travel and short films, a tutorial in Burmese, boxing reels and food reels. Every video plays on the page. Experience, equipment, CV and contact details follow. Yellow, black and white, with large condensed lettering.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Heinzo is Hein Kyaw Aung, a videographer and video editor in Dubai. Travel and short films, boxing reels and food reels, shot on Fujifilm and cut in DaVinci Resolve.">
 <meta property="og:title" content="Heinzo: videographer and video editor in Dubai">
@@ -17,185 +17,180 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffd91f'/%3E%3Cpath d='M7 5h6v8h6V5h6v22h-6v-9h-6v9H7z' fill='%2317130f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Instrument+Sans:wght@400;500;600&family=Noto+Sans+Myanmar:wght@400;600;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Instrument+Sans:wght@400;500;600&family=Noto+Sans+Myanmar:wght@400;900&display=swap">
 <style>
-:root{color-scheme:light;--yellow:#ffd91f;--ink:#17130f;--red:#c91d18;--gut:max(16px,4vw);
---big:"Big Shoulders Display","Oswald","Arial Narrow",Impact,sans-serif;--body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{color-scheme:light;--yellow:#ffd91f;--ink:#17130f;--soft:#cfc8bd;--gut:max(16px,4vw);--gap:clamp(20px,3vw,44px);--big:"Big Shoulders Display","Oswald","Arial Narrow",Impact,sans-serif;--body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--yellow);color:var(--ink);font:17px/1.5 var(--body);overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--ink);color:#fff;font:clamp(17px,.55vw + 12px,20px)/1.5 var(--body);overflow-x:clip}
 img{display:block;width:100%;height:auto}
 a{color:inherit}
-p{margin:0;max-width:56ch;text-wrap:pretty}
+p{margin:0;max-width:54ch;text-wrap:pretty}
 h1,h2,h3{margin:0;text-wrap:balance}
-h2{font:900 clamp(44px,7.4vw,104px)/.88 var(--big);text-transform:uppercase}
-:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;z-index:9;background:var(--ink);color:#fff;padding:12px 18px}
-.skip:focus{left:16px}
-
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 20px;background:var(--b,var(--ink));color:var(--c,#fff);font:600 16px/1.2 var(--body);text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn::before{content:"";border:solid transparent;border-width:6px 0 6px 10px;border-left-color:currentColor}
-.btn.plain::before{content:none}
-
-/* opening */
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px;padding:6px var(--gut) 0;font-weight:500;font-size:16px}
-.top p{display:flex;align-items:center;min-height:44px}
-nav{display:flex;flex-wrap:wrap;gap:0 clamp(14px,2vw,28px)}
-nav a{display:flex;align-items:center;min-height:44px;min-width:44px;text-decoration:none}
-nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
-.open{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 clamp(20px,4vw,64px);align-items:end;padding:0 var(--gut) clamp(12px,1.6vw,22px)}
-.mark{font:900 clamp(96px,17.5vw,270px)/.8 var(--big);text-transform:uppercase;letter-spacing:-.01em;padding-top:.06em}
-h1{font:600 clamp(20px,2.1vw,30px)/1.22 var(--body);max-width:24ch;padding-bottom:.3em}
-
-/* monitor and strip */
-.mon{position:relative;height:clamp(330px,56vh,640px);background:var(--bg);color:var(--fg);overflow:hidden}
-.mon img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:var(--pos,50% 50%)}
-.mon .cap{position:absolute;left:var(--gut);bottom:clamp(18px,3vw,40px);max-width:min(560px,80%);display:grid;gap:12px;justify-items:start}
-.mon strong{font:900 clamp(40px,6vw,88px)/.88 var(--big);text-transform:uppercase}
-.mon.wide::after{content:"";position:absolute;inset:0;background:linear-gradient(75deg,rgb(8 10 9/.82),rgb(8 10 9/0) 58%)}
-.mon .cap{z-index:1}
-.mon.tall img{left:auto;right:clamp(16px,9vw,150px);width:auto;aspect-ratio:9/16}
-.strip{display:flex;gap:3px;background:var(--ink);padding:3px 0 0;overflow-x:auto;scrollbar-width:none}
-.strip::-webkit-scrollbar{display:none}
-.strip button{flex:1 0 84px;height:92px;padding:0;border:0;background:none;cursor:pointer;position:relative;opacity:.62;transition:opacity .15s}
-.strip img{height:100%;object-fit:cover;object-position:var(--pos,50% 50%)}
-.strip button:hover,.strip [aria-pressed=true]{opacity:1}
-.strip [aria-pressed=true]::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 5px var(--yellow)}
-.strip button:focus-visible{outline-color:#fff;outline-offset:-8px}
-.play{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:12px var(--gut);background:var(--ink);color:#fff}
-.play .btn{--b:var(--yellow);--c:var(--ink)}
-.play .btn[aria-pressed=true]::before{border-width:0 4px;border-color:currentColor;width:12px;height:12px}
-
-/* chiang mai */
-.cm{background:#ee6231}
-.cm .show{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:28px clamp(24px,4vw,64px);align-items:end;padding:clamp(28px,4vw,56px) var(--gut)}
-.cm video{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#000;object-fit:contain}
-.cm h2{font-size:clamp(56px,8.6vw,132px)}
-.cm .more{font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:5px}
-.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2vw,28px);padding:0 var(--gut) clamp(28px,4vw,56px)}
-
-/* behind the edit */
-.bts{background:#1c1c20;color:#f1f1ee;padding-top:clamp(28px,4vw,56px)}
-.bts video{display:block;width:calc(100% - 2*var(--gut));height:auto;aspect-ratio:1600/956;margin:0 var(--gut);background:#1c1c20}
-.bts h2{color:#a9d40f}
-.bts .btn{--b:#f1f1ee;--c:var(--ink)}
-
-/* films */
-.floor{background:#101a17;color:#f2efe6}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:3px}
-.row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) auto;gap:20px clamp(24px,4vw,64px);align-items:end;padding:clamp(28px,4vw,56px) var(--gut) clamp(36px,5vw,72px)}
-.floor h2{color:#ff4a3d}
-.floor h2 span{display:block;font:900 .74em/1.5 "Noto Sans Myanmar",var(--body);margin-bottom:.14em}
-.floor .btn,.faith .btn{--b:#f2efe6;--c:var(--ink)}
-.faith{background:#554b47;color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr)}
-.faith>img{height:0;min-height:100%;object-fit:cover;object-position:50% 30%}
-.faith>div{display:flex;flex-direction:column;justify-content:space-between;gap:36px;padding:clamp(28px,4vw,64px) var(--gut) clamp(28px,4vw,64px) clamp(20px,4vw,64px)}
-.faith h2{color:var(--yellow);text-transform:none;font-size:clamp(72px,13vw,196px)}
-.txt{display:grid;gap:18px;justify-items:start}
-.stay{background:#e2bb8f;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr)}
-.stay .txt{align-content:end;padding:clamp(28px,4vw,56px) clamp(20px,3vw,48px) clamp(28px,4vw,56px) var(--gut)}
-.stay img{height:100%;min-height:320px;object-fit:cover;object-position:40% 50%}
-.stay h2{font-size:clamp(44px,5.4vw,80px)}
-
-/* refnodes */
-.ref{background:#22303d;color:#f3f1ea;display:grid;grid-template:"film txt" 1fr "film cut" auto/minmax(0,5.5fr) minmax(0,10fr);gap:clamp(24px,3vw,44px) clamp(24px,4vw,64px)}
-.ref video{display:block;width:100%;height:auto;background:#101820}
-.ref #refnodes-film{grid-area:film;aspect-ratio:9/16;align-self:start}
-.ref .txt{grid-area:txt;align-content:start}
-.ref figure{grid-area:cut;margin:0}
-.ref figure video{aspect-ratio:1600/930}
-.ref h2{color:#ffc93a;text-transform:none;font-size:clamp(64px,10vw,150px)}
-.ref .say{display:grid;grid-template-columns:1fr 1fr;gap:16px clamp(20px,3vw,44px)}
+h2{font:900 clamp(48px,7vw,104px)/.88 var(--big);text-transform:uppercase;color:var(--t)}
+small{display:block;font-size:max(15px,.85em);line-height:1.4;color:var(--soft)}
 [lang=my]{font-family:"Noto Sans Myanmar","Myanmar Text",var(--body)}
 p[lang=my],span[lang=my]{line-height:1.9}
-.ref figcaption{padding-top:12px;font-size:15px;line-height:1.5}
-.ref figcaption span{display:block}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+[hidden]{display:none!important}
+.skip{position:absolute;left:-999px;top:8px;z-index:9;background:var(--ink);color:#fff;padding:12px 18px}
+.skip:focus{left:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;background:var(--ink);color:#fff;border:2px solid var(--ink);font:600 17px/1.2 var(--body);text-decoration:none;transition:background .15s,color .15s}
+.btn.line,.btn:hover{background:none;color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
 
-/* boxing */
-.band{padding:clamp(36px,5vw,80px) var(--gut)}
-.box{background:#cdd1bf}
-.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(24px,3vw,44px)}
-.cut{display:grid;grid-template-columns:12fr 8fr 8fr 17fr;gap:clamp(14px,2vw,28px);align-items:end}
-.clip{display:block;text-decoration:none}
-.clip span{display:block;overflow:hidden;background:var(--ink)}
-.clip img{transition:transform .4s}
-.clip:hover img{transform:scale(1.03)}
-.clip b{display:flex;align-items:center;gap:10px;min-height:44px;padding-top:10px;font-weight:600;line-height:1.25}
-.clip b::before{content:"";flex:none;border:solid transparent;border-width:6px 0 6px 10px;border-left-color:currentColor}
-.clip:hover b{text-decoration:underline;text-underline-offset:4px}
-.clip small{display:block;font-size:15px;line-height:1.4;max-width:44ch}
+/* bar and opening */
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:20px;min-height:60px;padding:6px var(--gut);background:var(--yellow);color:var(--ink);font-size:17px;font-weight:500}
+.bar .btn{min-height:44px;padding:0 18px}
+.home{position:absolute;left:var(--gut);display:flex;align-items:center;min-height:44px;font:900 38px/1 var(--big);text-transform:uppercase;text-decoration:none;visibility:hidden}
+.bar.on .home{visibility:visible}
+.bar.on .role{visibility:hidden}
+nav{display:flex;gap:clamp(14px,2vw,30px);margin-left:auto}
+nav a{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+#menu{display:none;min-height:44px;padding:0 14px;border:2px solid var(--ink);background:none;color:inherit;font:600 17px/1 var(--body);cursor:pointer}
+header{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px clamp(24px,4.5vw,72px);align-items:end;padding:0 var(--gut) clamp(18px,2vw,28px);background:var(--yellow);color:var(--ink)}
+.mark{font:900 clamp(96px,17.5vw,270px)/.8 var(--big);text-transform:uppercase;letter-spacing:-.01em;padding-top:.04em}
+.hello{display:grid;gap:10px;justify-items:start}
+h1{font:600 clamp(22px,2.2vw,32px)/1.2 var(--body);max-width:24ch}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
 
-/* food */
-.food{background:var(--red);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px clamp(24px,5vw,80px);align-items:center}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,28px)}
+/* showreel and list */
+.screen{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,29vw,440px);gap:clamp(20px,2.4vw,36px);padding:clamp(16px,2.2vw,32px) var(--gut)}
+.reel{position:relative;align-self:start;aspect-ratio:16/9;background:#000}
+.reel img,.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel video{opacity:0}
+.reel.on video{opacity:1}
+.reel button{position:absolute;left:0;bottom:0;min-height:48px;padding:0 18px;border:0;background:var(--yellow);color:var(--ink);font:600 16px/1 var(--body);cursor:pointer}
+.reel button:hover,.clip:hover .tag{background:#fff}
+.reel button:focus-visible{outline-color:#fff}
+.list{display:flex;flex-direction:column;font-size:17px}
+.list p{padding-bottom:8px;color:var(--soft)}
+.list ul{flex:1;display:grid;grid-auto-rows:1fr;margin:0;padding:0;list-style:none}
+.list a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;height:100%;min-height:34px;margin:0 -10px;padding:0 10px;line-height:1.2;text-decoration:none}
+.list b{font-weight:600}
+.list span{color:var(--soft);font-size:15px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.list time{font-variant-numeric:tabular-nums}
+.list a:hover{background:var(--yellow);color:var(--ink)}
+.list a:hover span{color:inherit}
+.list a:focus-visible{outline-offset:-3px;outline-color:var(--yellow)}
+
+/* one kind of cover for every video */
+.clip{position:relative;display:block;overflow:hidden;background:#000}
+.clip img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:0;bottom:0;display:flex;align-items:center;gap:12px;min-height:48px;padding:0 18px;background:var(--yellow);color:var(--ink);font:600 17px/1 var(--body);font-variant-numeric:tabular-nums}
+.tag::before{content:"";border:solid transparent;border-width:8px 0 8px 13px;border-left-color:currentColor}
+.clip:focus-visible{outline-color:var(--yellow)}
+.clip+b{display:block;padding-top:14px;font-weight:600;line-height:1.3}
+
+/* films */
+section{padding-inline:var(--gut)}
+#films>*,.ref,.box,.food{padding-top:clamp(52px,7vw,112px)}
+.txt{display:grid;gap:18px;align-content:end}
+.film{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4.4fr);gap:var(--gap)}
+.film.flip{grid-template-columns:minmax(0,4.4fr) minmax(0,8fr)}
+.flip .txt{order:-1}
+#chiang-mai .clip{aspect-ratio:4/3}
+#behind-the-edit .clip{aspect-ratio:1600/956}
+.trio{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.6vw,24px)}
+.wide{padding-inline:0}
+.wide .clip{aspect-ratio:2.2}
+.wide .clip img{object-position:50% 45%}
+.wide .tag{left:var(--gut)}
+.row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px var(--gap);align-items:end}
+.wide .row{padding:clamp(20px,3vw,40px) var(--gut) 0}
+h2 span{display:block;font:900 .72em/1.6 "Noto Sans Myanmar",var(--body)}
+.two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr);gap:var(--gap);padding-inline:var(--gut)}
+.two section{padding:0}
+.two h2{margin:clamp(18px,2vw,30px) 0 14px}
+#faith .clip{aspect-ratio:4/3}
+#stay-consistent .clip{aspect-ratio:16/9}
+
+/* tutorial, boxing, food */
+.say{display:grid;gap:12px}
+.line2,.line3{display:grid;grid-template-columns:minmax(0,.5625fr) minmax(0,1.72fr);gap:var(--gap);margin-top:clamp(24px,3vw,44px)}
+.line2>.clip,.line3 div+div .clip,.food .clip{aspect-ratio:9/16}
+.line2>.clip{align-self:start}
+figure{margin:0}
+figure .clip{aspect-ratio:1600/930}
+figcaption{padding-top:14px;font-size:max(15px,.85em);color:var(--soft);max-width:70ch}
+figcaption span{display:block}
+.line3{grid-template-columns:minmax(0,1.778fr) minmax(0,.5625fr) minmax(0,.5625fr)}
+.line3 div:first-child .clip{aspect-ratio:16/9}
+.food{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3.5fr) minmax(0,3.5fr);gap:var(--gap);padding-bottom:clamp(52px,7vw,112px)}
+.food .txt{align-content:center}
 
 /* about, contact */
-.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);background:#fff}
-.about>img{height:100%;object-fit:cover}
-.about>div{padding:clamp(32px,5vw,80px) var(--gut) clamp(32px,5vw,80px) clamp(20px,4vw,64px);display:grid;gap:24px;align-content:center}
-.lead{font-size:clamp(20px,1.9vw,26px);line-height:1.38;max-width:36ch}
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);padding:0;background:#fff;color:var(--ink);--t:var(--ink)}
+.about>img{height:100%;object-fit:cover;object-position:72% 50%}
+.about>div{display:grid;gap:24px;align-content:center;padding:clamp(36px,5vw,80px) var(--gut) clamp(36px,5vw,80px) clamp(20px,4vw,64px)}
+.lead{font-size:1.25em;line-height:1.38;max-width:36ch}
 dl{margin:0;border-top:2px solid var(--ink)}
 dl div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:12px 0;border-bottom:1px solid rgb(23 19 15/.25)}
 dt{font-weight:600}
 dd{margin:0}
-dl dd:last-child{grid-column:1/-1;font-size:16px;max-width:62ch}
-dl dd:nth-of-type(1){text-align:end}
+dl dd:last-child{grid-column:1/-1;max-width:62ch}
+.contact{padding-block:clamp(40px,5vw,80px);background:var(--yellow);color:var(--ink);--t:var(--ink)}
 .contact h2{max-width:13ch}
-.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin-top:clamp(24px,3vw,44px);background:var(--ink);border-block:3px solid var(--ink)}
-.ways a{background:var(--yellow);padding:18px 20px 22px 0;text-decoration:none;font-weight:600;font-size:clamp(18px,1.8vw,24px);overflow-wrap:anywhere}
-.ways a+a{padding-left:20px}
+.contact small{color:inherit;font-weight:500}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:clamp(24px,3vw,44px) 0 28px;border-block:3px solid var(--ink)}
+.ways a{padding:18px 20px 22px 0;text-decoration:none;font-weight:600;font-size:clamp(18px,1.8vw,26px);overflow-wrap:anywhere}
+.ways a+a{padding-left:20px;border-left:3px solid var(--ink)}
+.ways small{font-size:16px}
 .ways a:hover{text-decoration:underline;text-underline-offset:5px}
-.ways small{display:block;font:500 15px/1.5 var(--body)}
-.contact .btn{margin-top:28px}
-html:has(dialog[open]){overflow:hidden}
-dialog{width:min(940px,100vw);max-width:none;height:100dvh;max-height:none;margin:0 auto;padding:0;border:0;background:#fff;color:var(--ink);overflow:auto;overscroll-behavior:contain}
-dialog::backdrop{background:rgb(23 19 15/.82)}
-dialog .bar{position:sticky;top:0;left:0;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 16px;background:var(--yellow)}
-dialog h3{font:600 18px/1.2 var(--body);margin-right:auto}
-dialog button,dialog .bar a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:none;color:inherit;font:600 16px/1 var(--body);text-decoration:none;cursor:pointer}
-dialog #cvclose{background:var(--ink);color:#fff}
-dialog [hidden]{display:none!important}
-dialog.big img{width:170%;max-width:none}
-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;background:var(--ink);color:#fff;padding:20px var(--gut);font-size:15px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding:20px var(--gut);font-size:16px}
 footer a{display:inline-flex;align-items:center;min-height:44px}
-footer p{display:flex;align-items:center}
 
+/* video player and CV */
+html:has(dialog[open]){overflow:hidden}
+dialog{max-width:none;max-height:none;margin:0 auto;padding:0;border:0;overscroll-behavior:contain}
+dialog::backdrop{background:rgb(23 19 15/.88)}
+dialog .top{position:sticky;top:0;left:0;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-height:60px;padding:8px 16px;background:var(--yellow);color:var(--ink)}
+dialog h3{font:600 18px/1.2 var(--body);margin-right:auto}
+dialog button,dialog .top a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:none;color:inherit;font:600 16px/1 var(--body);text-decoration:none;cursor:pointer}
+#playclose,#cvclose{background:var(--ink);color:#fff}
+#player{width:100vw;height:100dvh;background:#000;overflow:hidden}
+#player video{display:block;width:100%;height:calc(100dvh - 60px);background:#000;object-fit:contain}
+#cvbox{width:min(940px,100vw);height:100dvh;background:#fff;color:var(--ink);overflow:auto}
+#cvbox.big img{width:170%;max-width:none}
+
+@media(max-width:1000px){
+.screen{grid-template-columns:1fr}
+.list ul{grid-template-columns:1fr 1fr;column-gap:32px}
+.list a{min-height:44px}
+}
 @media(max-width:860px){
-.row{grid-template-columns:1fr;align-items:start}
-.row .btn{justify-self:start}
-.cut small{min-height:2.8em}
-.head,.food,.cm .show{grid-template-columns:1fr}
-.ref .say{grid-template-columns:1fr}
-.stay{grid-template-columns:1fr}
-.stay img{order:-1;height:auto;min-height:0}
+.role{display:none}
+.film,.film.flip,.row{grid-template-columns:1fr}
+.flip .txt{order:0}
+.film{gap:20px}
 }
 @media(max-width:640px){
-dialog.big img{width:260%}
-.top p{display:none}
-.top nav{width:100%;justify-content:space-between;gap:0;font-size:15px}
-.top nav a{min-width:0}
-.open{grid-template-columns:1fr;gap:12px}
-.mark{font-size:34vw}
-h1{font-size:21px;padding:0}
-.mon{height:min(118vw,62vh);min-height:380px}
-.mon.tall img{left:0;right:0;width:100%;aspect-ratio:auto}
-.mon.tall::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgb(8 10 9/.86),rgb(8 10 9/0) 62%)}
-.mon.wide img{height:74%}
-.mon.wide::after{background:linear-gradient(0deg,var(--bg) 27%,transparent 56%)}
-.mon,.mon.tall{--fg:#fff!important}
-.pair{grid-template-columns:1fr}
-.faith{grid-template-columns:1fr}
-.faith>img{height:auto;min-height:0;aspect-ratio:1/1.1;object-position:50% 20%}
-.faith>div{padding-inline:var(--gut)}
-.ref{grid-template:"txt" "film" "cut"/minmax(0,1fr)}
-.cut{grid-template-columns:1fr 1fr}
-.cut small{min-height:0}
-.cut .wide,.cut .first{grid-column:1/-1}
-.about{grid-template-columns:1fr}
+.list{display:none}
+#menu{display:block}
+.bar{justify-content:space-between}
+.home{left:50%;transform:translateX(-50%)}
+nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;gap:0;padding:4px var(--gut) 16px;background:var(--yellow);border-bottom:3px solid var(--ink)}
+.bar.menu nav{display:flex}
+nav a{justify-content:flex-start;min-height:52px;font-size:20px;font-weight:600;border-top:1px solid rgb(23 19 15/.25)}
+header{grid-template-columns:1fr;gap:14px}
+.mark{font-size:33.5vw}
+.screen{padding:0}
+.reel{aspect-ratio:4/5}
+.wide .clip{aspect-ratio:16/10}
+.two,.about,.ways{grid-template-columns:1fr}
+.two{row-gap:52px}
+.line2{grid-template-columns:1fr}
+.line2>.clip{aspect-ratio:4/5}
+.line3{grid-template-columns:1fr 1fr;gap:20px 12px}
+.line3 div:first-child{grid-column:1/-1}
+.food{grid-template-columns:1fr 1fr;gap:20px 12px}
+.food .txt{grid-column:1/-1}
 .about>div{padding-inline:var(--gut)}
-.ways{grid-template-columns:1fr}
-.ways a,.ways a+a{padding:14px 0 16px}
+.about>img{height:auto;aspect-ratio:1.15;object-position:50% 20%}
+.ways a,.ways a+a{padding:14px 0 16px;border-left:0}
+.ways a+a{border-top:3px solid var(--ink)}
+#cvbox.big img{width:260%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -203,132 +198,132 @@ h1{font-size:21px;padding:0}
 <body>
 <a class="skip" href="#films">Skip to the films</a>
 
+<div class="bar" id="bar">
+  <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <p class="role">Videographer and video editor</p>
+  <a class="home" href="#top" aria-label="Heinzo, back to the top">Heinzo</a>
+  <nav id="nav" aria-label="Sections"><a href="#films">Films</a><a href="#refnodes">Tutorial</a><a href="#boxing">Boxing</a><a href="#food">Food</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="btn cv" href="Hein-Kyaw-Aung-CV.pdf" target="_blank" rel="noopener" aria-label="Open my CV">CV</a>
+</div>
+
 <header id="top">
-  <div class="top">
-    <p>Videographer and video editor</p>
-    <nav aria-label="Sections"><a href="#films">Films</a><a href="#refnodes">Tutorial</a><a href="#boxing">Boxing</a><a href="#food">Food</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-  </div>
-  <div class="open">
-    <div class="mark">Heinzo</div>
+  <div class="mark" id="mark">Heinzo</div>
+  <div class="hello">
     <h1>I’m Hein Kyaw Aung. I film and edit short video in Dubai.</h1>
+    <p>I’m looking for a full-time role.</p>
+    <div class="acts"><a class="btn cv" href="Hein-Kyaw-Aung-CV.pdf" target="_blank" rel="noopener">Open my CV</a><a class="btn line" href="mailto:hnkwaung@gmail.com">Email me</a></div>
   </div>
 </header>
 
 <main>
-<section aria-label="All thirteen videos">
-  <div class="mon wide" id="mon" style="--bg:#2a2320;--fg:#fff;--pos:50% 84%">
-    <img id="monimg" src="img/lake.jpg" width="1440" height="1080" fetchpriority="high" alt="Three friends sit at the edge of a lake at dusk, with dark hills and a pink sky behind them">
-    <div class="cap" aria-live="polite"><strong id="montitle">Chiang Mai</strong><span id="monkind">Travel film, three minutes</span><a class="btn" id="monlink" style="--b:#fff;--c:#17130f" href="#chiang-mai">Watch the film</a></div>
+<section class="screen" aria-label="Showreel and all videos">
+  <div class="reel">
+    <picture><source media="(max-width:640px)" srcset="img/reel-tall-720.webp" width="720" height="900"><img src="img/reel-wide-1280.webp" width="1280" height="720" fetchpriority="high" alt="Three friends at the edge of a lake at dusk, with the words CHIANG MAI standing behind the hills"></picture>
+    <video id="reel" muted loop playsinline preload="none" aria-label="Showreel, 20 seconds, no sound"></video>
+    <button type="button" id="reelbtn">Play showreel</button>
   </div>
-  <div class="strip" id="strip" role="group" aria-label="Choose a video"></div>
-  <div class="play"><button class="btn" id="play" type="button" aria-pressed="false">Play the stills</button><span>Thirteen videos. Tap or move across the strip to see a frame from each.</span></div>
+  <div class="list">
+    <p>All 12 videos. Choose one to play it here.</p>
+    <ul>
+        <li><a href="video/chiang-mai.mp4" data-title="Chiang Mai" aria-label="Play Chiang Mai, Travel film, 3 minutes 13 seconds"><b>Chiang Mai</b><span>Travel film</span><time>3:13</time></a></li>
+        <li><a href="video/behind-the-edit.mp4" data-title="Behind the edit" aria-label="Play Behind the edit, Timeline, 3 minutes 13 seconds"><b>Behind the edit</b><span>Timeline</span><time>3:13</time></a></li>
+        <li><a href="video/the-4th-floor.mp4" data-title="The 4th Floor" aria-label="Play The 4th Floor, Thriller, 1 minute"><b>The 4th Floor</b><span>Thriller</span><time>1:00</time></a></li>
+        <li><a href="video/faith.mp4" data-title="Faith" aria-label="Play Faith, Personal film, 1 minute 3 seconds"><b>Faith</b><span>Personal film</span><time>1:03</time></a></li>
+        <li><a href="video/stay-consistent.mp4" data-title="Stay Consistent" aria-label="Play Stay Consistent, Personal film, 1 minute"><b>Stay Consistent</b><span>Personal film</span><time>1:00</time></a></li>
+        <li><a href="video/refnodes.mp4" data-title="RefNodes" aria-label="Play RefNodes, Tutorial in Burmese, 2 minutes 52 seconds"><b>RefNodes</b><span>Tutorial in Burmese</span><time>2:52</time></a></li>
+        <li><a href="video/refnodes-edit.mp4" data-title="Behind RefNodes" aria-label="Play Behind RefNodes, Timeline, 2 minutes 51 seconds"><b>Behind RefNodes</b><span>Timeline</span><time>2:51</time></a></li>
+        <li><a href="video/discipline.mp4" data-title="Discipline" aria-label="Play Discipline, Gym film, 57 seconds"><b>Discipline</b><span>Gym film</span><time>0:57</time></a></li>
+        <li><a href="video/coach.mp4" data-title="Coach interview" aria-label="Play Coach interview, Boxing reel, 42 seconds"><b>Coach interview</b><span>Boxing reel</span><time>0:42</time></a></li>
+        <li><a href="video/boxing-edit.mp4" data-title="Boxing edit" aria-label="Play Boxing edit, Timeline, 13 seconds"><b>Boxing edit</b><span>Timeline</span><time>0:13</time></a></li>
+        <li><a href="video/food-1.mp4" data-title="Aspava House, first reel" aria-label="Play Aspava House, first reel, Food, 16 seconds"><b>Aspava House, first reel</b><span>Food</span><time>0:16</time></a></li>
+        <li><a href="video/food-2.mp4" data-title="Aspava House, second reel" aria-label="Play Aspava House, second reel, Food, 27 seconds"><b>Aspava House, second reel</b><span>Food</span><time>0:27</time></a></li>
+    </ul>
+  </div>
 </section>
 
 <div id="films">
-<section class="cm" id="chiang-mai">
-  <div class="show">
-    <video id="film" controls playsinline preload="none" poster="img/chiang-mai.jpg" width="960" height="720" aria-label="Chiang Mai, a travel film, 3 minutes 13 seconds"><source src="video/chiang-mai.mp4" type="video/mp4"><a href="video/chiang-mai.mp4">Open the film</a></video>
-    <div class="txt">
-      <h2>Chiang Mai</h2>
-      <p>My newest film. It goes from stuck in a dark corridor to the forest, the road, the lake and the golden hour. Three minutes in 4:3, with titles built into the shots and layered sound design. December 2026.</p>
-      <a class="more" href="#behind-the-edit">See how I edited it</a>
-    </div>
+<section class="film big" id="chiang-mai" style="--t:#ff6238">
+  <a class="clip" href="video/chiang-mai.mp4" data-title="Chiang Mai" aria-label="Play Chiang Mai, 3 minutes 13 seconds"><img src="img/chiang-mai-800.webp" srcset="img/chiang-mai-800.webp 800w, img/chiang-mai-1600.webp 1600w" sizes="(max-width:860px) 92vw, 60vw" width="1600" height="1200" loading="lazy" alt="Three friends sit at the edge of a lake at dusk, with dark hills and a pink sky behind them"><span class="tag">3:13</span></a>
+  <div class="txt">
+    <h2>Chiang Mai</h2>
+    <p>My newest film. It goes from stuck in a dark corridor to the forest, the road, the lake and the golden hour. Three minutes in 4:3, with titles built into the shots and layered sound design. December 2026.</p>
   </div>
   <div class="trio">
-    <img src="img/stuck.jpg" width="900" height="675" loading="lazy" alt="The word STUCK standing at the end of a dark corridor">
-    <img src="img/keep-moving.jpg" width="900" height="675" loading="lazy" alt="The words KEEP MOVING around a foot kick-starting a motorbike">
-    <img src="img/golden-hour.jpg" width="900" height="675" loading="lazy" alt="The words GOLDEN HOUR in the sky above a windmill, with the O drawn as a setting sun">
+    <img src="img/stuck-360.webp" srcset="img/stuck-360.webp 360w, img/stuck-900.webp 900w" sizes="30vw" width="900" height="675" loading="lazy" alt="The word STUCK standing at the end of a dark corridor">
+    <img src="img/keep-moving-360.webp" srcset="img/keep-moving-360.webp 360w, img/keep-moving-900.webp 900w" sizes="30vw" width="900" height="675" loading="lazy" alt="The words KEEP MOVING around a foot kick-starting a motorbike">
+    <img src="img/golden-hour-360.webp" srcset="img/golden-hour-360.webp 360w, img/golden-hour-900.webp 900w" sizes="30vw" width="900" height="675" loading="lazy" alt="The words GOLDEN HOUR in the sky above a windmill, with the O drawn as a setting sun">
   </div>
 </section>
 
-<section class="bts" id="behind-the-edit">
-  <video id="edit" controls playsinline preload="none" poster="img/timeline.jpg" width="1600" height="956" aria-label="Screen recording of the Chiang Mai timeline playing in DaVinci Resolve, 3 minutes 13 seconds"><source src="video/behind-the-edit.mp4" type="video/mp4"><a href="video/behind-the-edit.mp4">Open the recording</a></video>
-  <div class="row">
+<section class="film big flip" id="behind-the-edit" style="--t:#b4de22">
+  <a class="clip" href="video/behind-the-edit.mp4" data-title="Behind the edit" aria-label="Play Behind the edit, 3 minutes 13 seconds"><img src="img/timeline-800.webp" srcset="img/timeline-800.webp 800w, img/timeline-1600.webp 1600w" sizes="(max-width:860px) 92vw, 60vw" width="1600" height="956" loading="lazy" alt="The Chiang Mai timeline in DaVinci Resolve, with a windmill shot in the viewer above stacked sound tracks"><span class="tag">3:13</span></a>
+  <div class="txt">
     <h2>Behind the edit</h2>
     <p>The whole Chiang Mai timeline in DaVinci Resolve, from first frame to last. 76 clips of picture, with footsteps, wind, water and crickets laid under them on more than a dozen sound tracks. Follow the red line to see each sound come in.</p>
-    <a class="btn" href="https://www.instagram.com/reel/DhC1-0Vu13t/" target="_blank" rel="noopener">Sound design reel</a>
   </div>
 </section>
 
-<section class="floor" id="the-4th-floor">
-  <div class="pair">
-    <img src="img/floor-eye.jpg" width="1280" height="720" loading="lazy" alt="Extreme close-up of a closed eye in low warm light">
-    <img src="img/floor-bell.jpg" width="1280" height="720" loading="lazy" alt="A hand reaching for the clapper of a bronze temple bell, with golden Buddha statues behind">
-  </div>
+<section class="wide" id="the-4th-floor" style="--t:#ff4a3d">
+  <a class="clip" href="video/the-4th-floor.mp4" data-title="The 4th Floor" aria-label="Play The 4th Floor, 1 minute"><img src="img/floor-800.webp" srcset="img/floor-800.webp 800w, img/floor-1276.webp 1276w" sizes="100vw" width="1276" height="718" loading="lazy" alt="Extreme close-up of an open eye in low warm light"><span class="tag">1:00</span></a>
   <div class="row">
     <h2><span lang="my">၄လွှာ</span>The 4th Floor</h2>
     <p>A one-minute thriller that starts in an empty corridor at night. Shot on Fujifilm, with practical light and very little of it. May 2026.</p>
-    <a class="btn" href="https://www.instagram.com/reel/DXy9cOdzWwr/" target="_blank" rel="noopener">Watch the thriller</a>
   </div>
 </section>
 
-<section class="faith" id="faith">
-  <img src="img/faith.jpg" width="660" height="1170" loading="lazy" alt="Faith title frame: a young man in profile looks out from a balcony at dusk">
-  <div>
-    <div class="txt">
-      <h2>Faith</h2>
-      <p>A minute about feeling lost, then praying and working your way back. Subtitled, and framed in 4:3. April 2026.</p>
-      <a class="btn" href="https://www.instagram.com/reel/DXej64_E0SY/" target="_blank" rel="noopener">Watch Faith</a>
-    </div>
-    <div class="pair">
-      <img src="img/faith-phone.jpg" width="960" height="720" loading="lazy" alt="A young man lit only by his phone, subtitle reads: while scrolling through reels">
-      <img src="img/faith-truck.jpg" width="960" height="720" loading="lazy" alt="Seen from behind, walking past a red truck and yellow trees, subtitle reads: I can do all things through Christ">
-    </div>
-  </div>
+<div class="two">
+<section id="faith" style="--t:#ffd91f">
+  <a class="clip" href="video/faith.mp4" data-title="Faith" aria-label="Play Faith, 1 minute 3 seconds"><img src="img/faith-640.webp" srcset="img/faith-640.webp 640w, img/faith-960.webp 960w" sizes="(max-width:640px) 92vw, 40vw" width="960" height="720" loading="lazy" alt="A young man in profile looks out of a window over apartment blocks at dusk"><span class="tag">1:03</span></a>
+  <h2>Faith</h2>
+  <p>A minute about feeling lost, then praying and working your way back. Subtitled, and framed in 4:3. April 2026.</p>
 </section>
-
-<section class="stay" id="stay-consistent">
-  <div class="txt">
-    <h2>Stay consistent</h2>
-    <p>A one-minute film about discipline: a notebook, crumpled pages and one hard strip of window light. “It’s hard but worth it.” May 2026.</p>
-    <a class="btn" href="https://www.instagram.com/reel/DYKPpcFzew0/" target="_blank" rel="noopener">Watch Stay Consistent</a>
-  </div>
-  <img src="img/stay.jpg" width="1280" height="720" loading="lazy" alt="Stay Consistent title frame: a man sits in shadow beside a window with light across his shoulder">
+<section id="stay-consistent" style="--t:#f7a154">
+  <a class="clip" href="video/stay-consistent.mp4" data-title="Stay Consistent" aria-label="Play Stay Consistent, 1 minute"><img src="img/stay-800.webp" srcset="img/stay-800.webp 800w, img/stay-1276.webp 1276w" sizes="(max-width:640px) 92vw, 54vw" width="1276" height="718" loading="lazy" alt="A man sits in shadow beside a window with light across his shoulder"><span class="tag">1:00</span></a>
+  <h2>Stay consistent</h2>
+  <p>A one-minute film about discipline: a notebook, crumpled pages and one hard strip of window light. “It’s hard but worth it.” May 2026.</p>
 </section>
 </div>
+</div>
 
-<section class="band ref" id="refnodes">
-  <div class="txt">
+<section class="ref" id="refnodes" style="--t:#ffc93a">
+  <div class="row">
     <h2>RefNodes</h2>
     <div class="say">
-      <p lang="my">ကျွန်တော်ကိုယ်တိုင် ဖန်တီးထားတဲ့ DaVinci Resolve plugin အကြောင်း မြန်မာလို ရှင်းပြထားတဲ့ ဗီဒီယိုပါ။ ကြိုက်တဲ့ reference ပုံတစ်ပုံ ထည့်လိုက်ရင် အဲဒီအရောင်နဲ့ နီးစပ်အောင် node ၁၁ ခု ထည့်ပေးပါတယ်။</p>
       <p>A three-minute tutorial in Burmese about a DaVinci Resolve plugin I made. Paste in a reference image and it adds 11 grading nodes to bring your clip closer to that look. December 2026.</p>
+      <p lang="my">ကျွန်တော်ကိုယ်တိုင် ဖန်တီးထားတဲ့ DaVinci Resolve plugin အကြောင်း မြန်မာလို ရှင်းပြထားတဲ့ ဗီဒီယိုပါ။ ကြိုက်တဲ့ reference ပုံတစ်ပုံ ထည့်လိုက်ရင် အဲဒီအရောင်နဲ့ နီးစပ်အောင် node ၁၁ ခု ထည့်ပေးပါတယ်။</p>
     </div>
   </div>
-  <video id="refnodes-film" controls playsinline preload="none" poster="img/refnodes.jpg" width="810" height="1440" aria-label="RefNodes tutorial in Burmese with Burmese captions, 2 minutes 52 seconds"><source src="video/refnodes.mp4" type="video/mp4"><a href="video/refnodes.mp4">Open the tutorial</a></video>
-  <figure id="refnodes-edit">
-    <video controls playsinline preload="none" poster="img/refnodes-edit.jpg" width="1600" height="930" aria-label="Screen recording of the RefNodes tutorial timeline playing in DaVinci Resolve, 2 minutes 51 seconds"><source src="video/refnodes-edit.mp4" type="video/mp4"><a href="video/refnodes-edit.mp4">Open the recording</a></video>
-    <figcaption><span lang="my">ဒီဗီဒီယိုကို တည်းဖြတ်ထားတဲ့ timeline ပါ။</span> The edit behind it: 42 voice clips, more than 90 sound effects, and a cut-out layer that lets the titles sit behind my head.</figcaption>
-  </figure>
+  <div class="line2">
+    <a class="clip" href="video/refnodes.mp4" data-title="RefNodes" aria-label="Play RefNodes, 2 minutes 52 seconds"><img src="img/refnodes-480.webp" srcset="img/refnodes-480.webp 480w, img/refnodes-810.webp 810w" sizes="(max-width:640px) 92vw, 23vw" width="810" height="1440" loading="lazy" alt="Hein speaks to camera under the word REFERENCE and a photo of a forest road, with Burmese captions"><span class="tag">2:52</span></a>
+    <figure><a class="clip" href="video/refnodes-edit.mp4" data-title="Behind RefNodes" aria-label="Play Behind RefNodes, 2 minutes 51 seconds"><img src="img/refnodes-edit-800.webp" srcset="img/refnodes-edit-800.webp 800w, img/refnodes-edit-1600.webp 1600w" sizes="(max-width:640px) 92vw, 68vw" width="1600" height="930" loading="lazy" alt="The RefNodes tutorial timeline in DaVinci Resolve"><span class="tag">2:51</span></a>
+    <figcaption><span lang="my">ဒီဗီဒီယိုကို တည်းဖြတ်ထားတဲ့ timeline ပါ။</span> The edit behind it: 42 voice clips, more than 90 sound effects, and a cut-out layer that lets the titles sit behind my head.</figcaption></figure>
+  </div>
 </section>
 
-<section class="band box" id="boxing">
-  <div class="head">
+<section class="box" id="boxing" style="--t:#fff">
+  <div class="row">
     <h2>Boxing reels</h2>
     <p>I spent two months as content creator intern at Spartan Boxing Club in Dubai. I filmed training sessions, fight nights and brand campaigns, and cut vertical reels within 48 hours of each shoot.</p>
   </div>
-  <div class="cut">
-    <a class="clip first" href="https://www.instagram.com/reel/Dbc0jK0umoc/" target="_blank" rel="noopener"><span><img src="img/discipline.jpg" width="720" height="1280" loading="lazy" alt="A boxer throws a straight punch while shadow boxing in a gym, under the word DISCIPLINE in orange"></span><b>Discipline</b><small>Shadow boxing, vertical reel</small></a>
-    <a class="clip" href="https://drive.google.com/file/d/10RjoUMe1e05DERPhBuGiKx53R1a0tvC6/view" target="_blank" rel="noopener"><span><img src="img/bag.jpg" width="810" height="1440" loading="lazy" alt="A boxer driving a punch into a heavy bag under strip lights"></span><b>Bag work</b><small>Vertical training reel</small></a>
-    <a class="clip" href="https://www.instagram.com/reel/Db0uRJmoYNJ/" target="_blank" rel="noopener"><span><img src="img/edit.jpg" width="720" height="1280" loading="lazy" alt="Editing timeline on screen with a boxing coach in the viewer above stacked video and sound tracks"></span><b>Boxing edit</b><small>Timeline breakdown</small></a>
-    <a class="clip wide" href="https://drive.google.com/file/d/17UI7zTiyZYciYUEWwtg70kqbojgJHxuH/view" target="_blank" rel="noopener"><span><img src="img/rope.jpg" width="1280" height="720" loading="lazy" alt="Feet in black trainers leaving the gym floor during a rope skip"></span><b>Rope</b><small>Widescreen training cut</small></a>
+  <div class="line3">
+    <div><a class="clip" href="video/discipline.mp4" data-title="Discipline" aria-label="Play Discipline, 57 seconds"><img src="img/discipline-800.webp" srcset="img/discipline-800.webp 800w, img/discipline-1600.webp 1600w" sizes="(max-width:640px) 92vw, 57vw" width="1600" height="900" loading="lazy" alt="Hands being bound in bright red boxing wraps"><span class="tag">0:57</span></a><b>Discipline</b><small>Gym film, one minute, widescreen</small></div>
+    <div><a class="clip" href="video/coach.mp4" data-title="Coach interview" aria-label="Play Coach interview, 42 seconds"><img src="img/coach-480.webp" srcset="img/coach-480.webp 480w, img/coach-810.webp 810w" sizes="(max-width:640px) 45vw, 20vw" width="810" height="1440" loading="lazy" alt="A boxing coach speaks to camera in the gym, with the word CHAMPION behind his head"><span class="tag">0:42</span></a><b>Coach interview</b><small>Vertical reel with captions</small></div>
+    <div><a class="clip" href="video/boxing-edit.mp4" data-title="Boxing edit" aria-label="Play Boxing edit, 13 seconds"><img src="img/boxing-edit-480.webp" srcset="img/boxing-edit-480.webp 480w, img/boxing-edit-720.webp 720w" sizes="(max-width:640px) 45vw, 20vw" width="720" height="1280" loading="lazy" alt="Editing timeline on screen with a boxing coach in the viewer above stacked video and sound tracks"><span class="tag">0:13</span></a><b>Boxing edit</b><small>Timeline breakdown</small></div>
   </div>
 </section>
 
-<section class="band food" id="food">
+<section class="food" id="food" style="--t:#ecbd62">
   <div class="txt">
     <h2>Food reels</h2>
     <p>Two personal sample reels shot at Aspava House, a Turkish kebab and döner restaurant.</p>
     <p>I also work in restaurants, so I know how a busy service moves.</p>
   </div>
-  <div class="duo">
-    <a class="clip" href="https://drive.google.com/file/d/17CrXiWBdCWG5VWj3GxHC7zKGA3T7eY-d/view" target="_blank" rel="noopener"><span><img src="img/food-1.jpg" width="720" height="1280" loading="lazy" alt="The lit gold and black sign of Aspava House seen from below"></span><b>Aspava House, first reel</b></a>
-    <a class="clip" href="https://drive.google.com/file/d/1l_zecxmyQ-9NvYA08iyk-HYdObqPqF-S/view" target="_blank" rel="noopener"><span><img src="img/food-2.jpg" width="720" height="1280" loading="lazy" alt="The Aspava House sign sliding out from behind a dark pillar"></span><b>Aspava House, second reel</b></a>
-  </div>
+  <div><a class="clip" href="video/food-1.mp4" data-title="Aspava House, first reel" aria-label="Play Aspava House, first reel, 16 seconds"><img src="img/food-1-480.webp" srcset="img/food-1-480.webp 480w, img/food-1-810.webp 810w" sizes="(max-width:640px) 45vw, 27vw" width="810" height="1440" loading="lazy" alt="A plate of stuffed vine leaves topped with lemon slices"><span class="tag">0:16</span></a><b>Aspava House</b><small>First reel</small></div>
+  <div><a class="clip" href="video/food-2.mp4" data-title="Aspava House, second reel" aria-label="Play Aspava House, second reel, 27 seconds"><img src="img/food-2-480.webp" srcset="img/food-2-480.webp 480w, img/food-2-810.webp 810w" sizes="(max-width:640px) 45vw, 27vw" width="810" height="1440" loading="lazy" alt="Many hands setting small dishes along a table, seen from above"><span class="tag">0:27</span></a><b>Aspava House</b><small>Second reel</small></div>
 </section>
 
 <section class="about" id="about">
-  <img src="img/portrait.jpg" width="896" height="896" loading="lazy" alt="Hein Kyaw Aung in profile against a black background">
+  <img src="img/portrait-480.webp" srcset="img/portrait-480.webp 480w, img/portrait-896.webp 896w" sizes="(max-width:640px) 100vw, 40vw" width="896" height="896" loading="lazy" alt="Hein Kyaw Aung in profile against a black background">
   <div>
     <h2>About</h2>
     <p class="lead">I’m looking for a full-time role where I can learn from an experienced team and film people, properties and lifestyle.</p>
@@ -341,80 +336,93 @@ h1{font-size:21px;padding:0}
   </div>
 </section>
 
-<section class="band contact" id="contact">
+<section class="contact" id="contact">
   <h2>Hire me to film or edit</h2>
   <div class="ways">
     <a href="mailto:hnkwaung@gmail.com"><small>Email</small>hnkwaung@gmail.com</a>
     <a href="tel:+971525493365"><small>Phone</small>+971 52 549 3365</a>
     <a href="https://www.instagram.com/theheinzo/" target="_blank" rel="noopener"><small>Instagram</small>@theheinzo</a>
   </div>
-  <a class="btn plain" id="cv" href="Hein-Kyaw-Aung-CV.pdf" target="_blank" rel="noopener">Open my CV</a>
+  <a class="btn cv" href="Hein-Kyaw-Aung-CV.pdf" target="_blank" rel="noopener">Open my CV</a>
 </section>
+</main>
+
+<dialog id="player" aria-labelledby="playname">
+  <div class="top"><h3 id="playname">Video</h3><button type="button" id="playclose" autofocus>Close</button></div>
+  <video id="play" controls playsinline></video>
+</dialog>
 <dialog id="cvbox" aria-labelledby="cvname">
-  <div class="bar"><h3 id="cvname">My CV</h3><button type="button" id="cvzoom" aria-pressed="false">Zoom in</button><a id="cvpdf" href="Hein-Kyaw-Aung-CV.pdf" target="_blank" rel="noopener" hidden>PDF</a><button type="button" id="cvclose">Close</button></div>
+  <div class="top"><h3 id="cvname">My CV</h3><button type="button" id="cvzoom" aria-pressed="false">Zoom in</button><a id="cvpdf" href="Hein-Kyaw-Aung-CV.pdf" target="_blank" rel="noopener" hidden>PDF</a><button type="button" id="cvclose" autofocus>Close</button></div>
   <img src="img/cv.jpg" width="1600" height="2264" loading="lazy" alt="CV of Hein Kyaw Aung, junior videographer and video editor in Dubai. Video experience: content creator intern at Spartan Boxing Club, Dubai, 2 months; assistant videographer at Prostudio, Myanmar, 2024. Hospitality experience: runner at Bar des Prés, present; runner at TuttoPassa, Delano Dubai, 1 year. Skills: filming, editing, content planning. Software: DaVinci Resolve, CapCut Pro, LumaFusion, Adobe Lightroom, Canva. Equipment: Fujifilm X-M5, smartphone, tripods.">
 </dialog>
-</main>
 
 <footer><p>Heinzo is Hein Kyaw Aung, Dubai, UAE. © 2026</p><a href="#top">Back to the top</a></footer>
 
 <script>
 {
-const ig='https://www.instagram.com/reel/',gd='https://drive.google.com/file/d/';
-const V=[
- ['Chiang Mai','Travel film, three minutes','lake','wide','#2a2320','#fff','#chiang-mai','50% 84%'],
- ['Behind the edit','The Chiang Mai timeline','timeline','wide','#1c1c20','#fff','#behind-the-edit','50% 62%'],
- ['The 4th Floor','Thriller, one minute','floor','wide','#101a17','#fff',ig+'DXy9cOdzWwr/','50% 12%'],
- ['Faith','Personal film, one minute','faith','tall','#554b47','#ffd91f',ig+'DXej64_E0SY/','50% 24%'],
- ['Stay Consistent','Personal film, one minute','stay','wide','#0b0806','#fff',ig+'DYKPpcFzew0/','48% 40%'],
- ['RefNodes','Tutorial in Burmese, three minutes','refnodes','tall','#22303d','#ffc93a','#refnodes','50% 22%'],
- ['Behind RefNodes','The tutorial timeline','refnodes-edit','wide','#1c1c20','#fff','#refnodes-edit','100% 40%'],
- ['Discipline','Boxing, vertical reel','discipline','tall','#cdd1bf','#17130f',ig+'Dbc0jK0umoc/','50% 36%'],
- ['Bag work','Boxing, vertical reel','bag','tall','#cdd1bf','#17130f',gd+'10RjoUMe1e05DERPhBuGiKx53R1a0tvC6/view','50% 60%'],
- ['Rope','Boxing, widescreen','rope','wide','#4d5449','#fff',gd+'17UI7zTiyZYciYUEWwtg70kqbojgJHxuH/view','60% 60%'],
- ['Boxing edit','Boxing, timeline breakdown','edit','tall','#1d1b22','#fff',ig+'Db0uRJmoYNJ/','50% 22%'],
- ['Aspava House','Food, first sample reel','food-1','tall','#c91d18','#fff',gd+'17CrXiWBdCWG5VWj3GxHC7zKGA3T7eY-d/view','50% 60%'],
- ['Aspava House','Food, second sample reel','food-2','tall','#c91d18','#fff',gd+'1l_zecxmyQ-9NvYA08iyk-HYdObqPqF-S/view','40% 60%']];
-const $=i=>document.getElementById(i),mon=$('mon'),img=$('monimg'),strip=$('strip'),play=$('play');
-let at=0,timer=0;
-const host=u=>u.includes('instagram')?'Instagram':'Google Drive';
-strip.innerHTML=V.map((v,i)=>`<button type="button" aria-pressed="${!i}" aria-label="${v[0]}, ${v[1]}"><img src="img/${v[2]}.jpg" alt="" style="--pos:${v[7]}"></button>`).join('');
-const btns=[...strip.children];
-function show(i){
-  at=(i+V.length)%V.length;const v=V[at];
-  mon.className='mon '+v[3];mon.style.cssText=`--bg:${v[4]};--fg:${v[5]};--pos:${v[7]}`;
-  img.src=`img/${v[2]}.jpg`;img.alt=`Still from ${v[0]}`;
-  $('montitle').textContent=v[0];$('monkind').textContent=v[1];
-  const a=$('monlink'),here=v[6][0]==='#';a.href=v[6];a.textContent=here?'Watch the '+({'#chiang-mai':'film','#refnodes':'tutorial'}[v[6]]||'edit'):'Watch on '+host(v[6]);
-  if(here){a.removeAttribute('target');a.removeAttribute('rel')}else{a.target='_blank';a.rel='noopener'}
-  btns.forEach((b,n)=>b.setAttribute('aria-pressed',n===at));
-  const b=btns[at];strip.scrollTo({left:b.offsetLeft-(strip.clientWidth-b.clientWidth)/2});
+const $=i=>document.getElementById(i),media=q=>matchMedia(q).matches;
+
+// showreel: starts by itself unless the visitor asked for less motion or less data
+const reel=$('reel'),rb=$('reelbtn');
+let want=!media('(prefers-reduced-motion:reduce)')&&!navigator.connection?.saveData,seen=false;
+const run=()=>{
+  if(want&&seen&&!document.querySelector('dialog[open]')){
+    if(!reel.src)reel.src=`video/showreel-${media('(max-width:640px)')?'tall':'wide'}.mp4`;
+    reel.play().catch(()=>{want=false;label()});
+  }else reel.pause();
+};
+const label=()=>rb.textContent=want?'Pause showreel':'Play showreel';
+reel.addEventListener('playing',()=>reel.parentNode.classList.add('on'));
+rb.addEventListener('click',()=>{want=!want;label();run()});
+new IntersectionObserver(([e])=>{seen=e.isIntersecting;run()}).observe(reel);
+label();
+
+// every video opens in the same player; the phone's back button closes it
+const player=$('player'),film=$('play'),links=[...document.querySelectorAll('a[href^="video/"]')];
+const idOf=a=>a.getAttribute('href').slice(6,-4);
+function watch(id,go){
+  const a=links.find(l=>idOf(l)===id);if(!a)return;
+  $('playname').textContent=a.dataset.title;film.setAttribute('aria-label',a.dataset.title);
+  film.src=a.getAttribute('href');
+  if(!player.open)player.showModal();
+  run();if(go)film.play().catch(()=>{});
 }
-function stop(){clearInterval(timer);timer=0;play.setAttribute('aria-pressed','false');play.textContent='Play the stills'}
-btns.forEach((b,i)=>{
-  b.addEventListener('click',()=>{stop();show(i)});
-  b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){stop();if(i!==at)show(i)}});
+links.forEach(a=>a.addEventListener('click',e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+  e.preventDefault();const id=idOf(a);
+  try{history.pushState({film:id},'','#watch-'+id)}catch{}
+  watch(id,true);
+}));
+$('playclose').addEventListener('click',()=>player.close());
+player.addEventListener('close',()=>{
+  film.pause();film.removeAttribute('src');film.load();
+  if(history.state?.film)history.back();
+  run();
 });
-strip.addEventListener('keydown',e=>{
-  const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
-  if(d){e.preventDefault();stop();show(at+d);btns[at].focus()}
+addEventListener('popstate',e=>{
+  if(e.state?.film)watch(e.state.film,false);else if(player.open)player.close();
 });
+// a shared link such as #watch-faith opens that film
+const shared=location.hash.match(/^#watch-(.+)/);
+if(shared){try{history.replaceState(null,'',location.pathname)}catch{}watch(shared[1],false)}
+
 // the CV opens on the page; the PDF link shows only where the browser can open files
 const cvbox=$('cvbox'),zoom=$('cvzoom');
 const big=on=>{cvbox.classList.toggle('big',on);zoom.setAttribute('aria-pressed',on);zoom.textContent=on?'Zoom out':'Zoom in'};
 $('cvpdf').hidden=self!==top;
-$('cv').addEventListener('click',e=>{e.preventDefault();vids.forEach(v=>v.pause());big(false);cvbox.showModal();cvbox.scrollTo(0,0)});
+document.querySelectorAll('.cv').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();big(false);cvbox.showModal();cvbox.scrollTo(0,0);run()}));
 zoom.addEventListener('click',()=>big(!cvbox.classList.contains('big')));
 $('cvclose').addEventListener('click',()=>cvbox.close());
 cvbox.addEventListener('click',e=>{if(e.target===cvbox)cvbox.close()});
-const vids=[...document.querySelectorAll('video')];
-vids.forEach(v=>v.addEventListener('play',()=>vids.forEach(o=>o!==v&&o.pause())));
-$('monlink').addEventListener('click',()=>{stop();const u=V[at][6];if(u[0]==='#')document.querySelector(u+' video').play().catch(()=>{})});
-play.addEventListener('click',()=>{
-  if(timer)return stop();
-  play.setAttribute('aria-pressed','true');play.textContent='Pause';
-  show(at+1);timer=setInterval(()=>show(at+1),1400);
-});
+cvbox.addEventListener('close',run);
+
+// menu bar
+const bar=$('bar'),menu=$('menu');
+const fold=on=>{bar.classList.toggle('menu',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?'Close':'Menu'};
+menu.addEventListener('click',()=>fold(!bar.classList.contains('menu')));
+$('nav').addEventListener('click',()=>fold(false));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&bar.classList.contains('menu')){fold(false);menu.focus()}});
+new IntersectionObserver(([e])=>bar.classList.toggle('on',!e.isIntersecting),{rootMargin:'-60px 0px 0px'}).observe($('mark'));
 }
 </script>
 </body>
