@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Heinzo</title>
-<meta name="claude:search" content="Portfolio website of Heinzo, the working name of Hein Kyaw Aung, a videographer and video editor in Dubai. A silent 20-second showreel opens the page beside a list of twelve videos: travel and short films, a tutorial in Burmese, boxing reels and food reels. Every video plays on the page. Experience, skills, CV and contact details follow. Yellow, black and white, with large condensed lettering.">
+<meta name="claude:search" content="Portfolio website of Heinzo, the working name of Hein Kyaw Aung, a videographer and video editor in Dubai. A silent 20-second showreel opens the page beside a list of thirteen videos: a short documentary in 4K, travel and short films, a tutorial in Burmese, boxing reels and food reels. Every video plays on the page. Experience, skills, CV and contact details follow. Yellow, black and white, with large condensed lettering.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Heinzo is Hein Kyaw Aung, a videographer and video editor in Dubai. Travel and short films, boxing reels and food reels, shot on Fujifilm and cut in DaVinci Resolve.">
 <meta property="og:title" content="Heinzo: videographer and video editor in Dubai">
@@ -90,8 +90,9 @@ section{padding-inline:var(--gut)}
 .film{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4.4fr);gap:var(--gap)}
 .film.flip{grid-template-columns:minmax(0,4.4fr) minmax(0,8fr)}
 .flip .txt{order:-1}
-#chiang-mai .clip{aspect-ratio:4/3}
+#missing .clip,#chiang-mai .clip{aspect-ratio:4/3}
 #behind-the-edit .clip{aspect-ratio:1600/956}
+@media(min-width:861px){#missing h2 span{font-size:.55em;white-space:nowrap}}
 .trio{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.6vw,24px)}
 .wide{padding-inline:0}
 .wide .clip{aspect-ratio:2.2}
@@ -227,8 +228,9 @@ header{grid-template-columns:1fr;gap:14px}
     <button type="button" id="reelbtn">Play showreel</button>
   </div>
   <div class="list">
-    <p>All 12 videos. Choose one to play it here.</p>
+    <p>All 13 videos. Choose one to play it here.</p>
     <ul>
+        <li><a href="video/missing.mp4" data-uhd="video/missing-4k.mp4" data-title="Missing" aria-label="Play Missing, Short documentary, 2 minutes 29 seconds"><b>Missing</b><span>Short documentary</span><time>2:29</time></a></li>
         <li><a href="video/chiang-mai.mp4" data-title="Chiang Mai" aria-label="Play Chiang Mai, Travel film, 3 minutes 13 seconds"><b>Chiang Mai</b><span>Travel film</span><time>3:13</time></a></li>
         <li><a href="video/behind-the-edit.mp4" data-title="Behind the edit" aria-label="Play Behind the edit, Timeline, 3 minutes 13 seconds"><b>Behind the edit</b><span>Timeline</span><time>3:13</time></a></li>
         <li><a href="video/the-4th-floor.mp4" data-title="The 4th Floor" aria-label="Play The 4th Floor, Thriller, 1 minute"><b>The 4th Floor</b><span>Thriller</span><time>1:00</time></a></li>
@@ -246,11 +248,19 @@ header{grid-template-columns:1fr;gap:14px}
 </section>
 
 <div id="films">
+<section class="film big flip" id="missing" style="--t:#ffd91f">
+  <a class="clip" href="video/missing.mp4" data-uhd="video/missing-4k.mp4" data-title="Missing" aria-label="Play Missing, 2 minutes 29 seconds"><img src="img/missing-800.webp" srcset="img/missing-800.webp 800w, img/missing-1600.webp 1600w" sizes="(max-width:860px) 92vw, 60vw" width="1600" height="1200" loading="lazy" alt="Hein looks at himself in a wall of mirrors, half his face in warm light"><span class="tag">2:29</span></a>
+  <div class="txt">
+    <h2><span lang="my">ပျောက်သွားတဲ့လူ</span>Missing</h2>
+    <p>My newest film. In 2026, a man went missing and nobody noticed. A short documentary about my year, told as an interview. In Burmese with English subtitles, in 4K and 4:3. December 2026.</p>
+  </div>
+</section>
+
 <section class="film big" id="chiang-mai" style="--t:#ff6238">
   <a class="clip" href="video/chiang-mai.mp4" data-title="Chiang Mai" aria-label="Play Chiang Mai, 3 minutes 13 seconds"><img src="img/chiang-mai-800.webp" srcset="img/chiang-mai-800.webp 800w, img/chiang-mai-1600.webp 1600w" sizes="(max-width:860px) 92vw, 60vw" width="1600" height="1200" loading="lazy" alt="Three friends sit at the edge of a lake at dusk, with dark hills and a pink sky behind them"><span class="tag">3:13</span></a>
   <div class="txt">
     <h2>Chiang Mai</h2>
-    <p>My newest film. It goes from stuck in a dark corridor to the forest, the road, the lake and the golden hour. Three minutes in 4:3, with titles built into the shots and layered sound design. December 2026.</p>
+    <p>A travel film. It goes from stuck in a dark corridor to the forest, the road, the lake and the golden hour. Three minutes in 4:3, with titles built into the shots and layered sound design. December 2026.</p>
   </div>
   <div class="trio">
     <img src="img/stuck-360.webp" srcset="img/stuck-360.webp 360w, img/stuck-900.webp 900w" sizes="30vw" width="900" height="675" loading="lazy" alt="The word STUCK standing at the end of a dark corridor">
@@ -391,10 +401,21 @@ label();
 // every video opens in the same player; the phone's back button closes it
 const player=$('player'),film=$('play'),links=[...document.querySelectorAll('a[href^="video/"]')];
 const idOf=a=>a.getAttribute('href').slice(6,-4);
+// a film with a 4K copy (data-uhd) plays it on a big screen that can decode it; every other visitor gets the lighter file
+let uhd=false;
+const check4k=(async()=>{
+  if(screen.width*devicePixelRatio<2500||navigator.connection?.saveData)return;
+  const r=await navigator.mediaCapabilities.decodingInfo({type:'file',video:{contentType:'video/mp4; codecs="hvc1.1.6.L180.B0"',width:3840,height:2880,bitrate:4750000,framerate:24}});
+  uhd=r.supported&&r.smooth;
+})().catch(()=>{});
+film.addEventListener('error',()=>{
+  const a=links.find(l=>l.dataset.uhd&&l.dataset.uhd===film.getAttribute('src'));
+  if(a){uhd=false;film.src=a.getAttribute('href');film.play().catch(()=>{})}
+});
 function watch(id,go){
   const a=links.find(l=>idOf(l)===id);if(!a)return;
   $('playname').textContent=a.dataset.title;film.setAttribute('aria-label',a.dataset.title);
-  film.src=a.getAttribute('href');
+  film.src=uhd&&a.dataset.uhd||a.getAttribute('href');
   if(!player.open)player.showModal();
   run();if(go)film.play().catch(()=>{});
 }
@@ -415,7 +436,7 @@ addEventListener('popstate',e=>{
 });
 // a shared link such as #watch-faith opens that film
 const shared=location.hash.match(/^#watch-(.+)/);
-if(shared){try{history.replaceState(null,'',location.pathname)}catch{}watch(shared[1],false)}
+if(shared){try{history.replaceState(null,'',location.pathname)}catch{}check4k.then(()=>watch(shared[1],false))}
 
 // the CV opens on the page; the PDF link shows only where the browser can open files
 const cvbox=$('cvbox'),zoom=$('cvzoom');
